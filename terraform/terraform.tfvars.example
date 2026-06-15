@@ -1,0 +1,15 @@
+# Example values for a Terraform plan/apply run.
+project_name        = "azure-devops-demo"
+resource_group_name = "rg-azure-devops-demo"
+location            = "eastus"
+vnet_name           = "vnet-azure-devops-demo"
+subnet_name         = "snet-aks"
+aks_cluster_name    = "aks-azure-devops-demo"
+aks_dns_prefix      = "aks-azure-devops-demo"
+acr_name            = "acrazuredevopsdemo"
+key_vault_name      = "kv-azure-devops-demo"
+
+tags = {
+  environment = "demo"
+  owner       = "platform"
+}
